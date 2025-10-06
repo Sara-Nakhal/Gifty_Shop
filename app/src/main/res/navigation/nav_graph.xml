@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/loginFragment">
+
+    <fragment
+        android:id="@+id/loginFragment"
+        android:name="com.app.giftyshop.ui.login.LoginFragment"
+        android:label="login">
+        <action
+            android:id="@+id/action_login_to_signup"
+            app:destination="@id/signupFragment" />
+        <action
+            android:id="@+id/action_login_to_home"
+            app:destination="@id/homeFragment"
+            app:popUpTo="@id/loginFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/signupFragment"
+        android:name="com.app.giftyshop.ui.signup.SignupFragment"
+        android:label="signup">
+        <action
+            android:id="@+id/action_signup_to_login"
+            app:destination="@id/loginFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.app.giftyshop.ui.home.HomeFragment"
+        android:label="home">
+        <action
+            android:id="@+id/action_home_to_cart"
+            app:destination="@id/cartFragment" />
+        <action
+            android:id="@+id/action_home_to_favorites"
+            app:destination="@id/favoritesFragment" />
+        <action
+            android:id="@+id/action_home_to_details"
+            app:destination="@id/detailsFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/cartFragment"
+        android:name="com.app.giftyshop.ui.cart.CartFragment"
+        android:label="مشترياتي" />
+
+    <fragment
+        android:id="@+id/favoritesFragment"
+        android:name="com.app.giftyshop.ui.home.FavoritesFragment"
+        android:label="المفضلة" />
+
+    <fragment
+        android:id="@+id/detailsFragment"
+        android:name="com.app.giftyshop.ui.details.DetailsFragment"
+        android:label="تفاصيل المنتج" />
+
+    <action
+        android:id="@+id/action_cart_to_checkout"
+        app:destination="@id/checkoutFragment" />
+
+    <fragment
+        android:id="@+id/checkoutFragment"
+        android:name="com.app.giftyshop.ui.checkout.CheckoutFragment"
+        android:label="إتمام الطلب" />
+
+    <action
+        android:id="@+id/action_checkoutFragment_to_ordersFragment"
+        app:destination="@id/ordersFragment" />
+
+    <fragment
+        android:id="@+id/ordersFragment"
+        android:name="com.app.giftyshop.ui.orders.OrdersFragment"
+        android:label="طلباتي" />
+=    <fragment
+        android:id="@+id/orderDetailsFragment"
+        android:name="com.app.giftyshop.ui.orders.OrderDetailsFragment"
+        android:label="تفاصيل الطلب" >
+        <argument
+            android:name="orderId"
+            app:argType="string"/>
+    </fragment>
+
+    <action
+        android:id="@+id/action_ordersFragment_to_orderDetailsFragment"
+        app:destination="@id/orderDetailsFragment" />
+
+</navigation>

@@ -1,0 +1,19 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.GiftyShop" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/gifty_primary</item>
+        <item name="colorOnPrimary">@color/gifty_on_primary</item>
+        <item name="colorPrimaryContainer">@color/gifty_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/gifty_on_primary_container</item>
+
+        <item name="colorSecondary">@color/gifty_secondary</item>
+        <item name="colorOnSecondary">@color/gifty_on_secondary</item>
+        <item name="colorSecondaryContainer">@color/gifty_secondary_container</item>
+        <item name="colorOnSecondaryContainer">@color/gifty_on_secondary_container</item>
+
+        <item name="android:statusBarColor">@color/gifty_primary</item>
+        <item name="android:navigationBarColor">@color/gifty_surface</item>
+        <item name="colorSurface">@color/gifty_surface</item>
+        <item name="colorOnSurface">@color/gifty_on_surface</item>
+        <item name="android:windowBackground">@color/gifty_background</item>
+    </style>
+</resources>

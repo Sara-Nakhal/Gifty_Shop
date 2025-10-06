@@ -1,0 +1,18 @@
+<resources>
+    <color name="md_green">#72BF6A</color>
+
+    <color name="gifty_primary">#72BF6A</color>
+    <color name="gifty_on_primary">#FFFFFFFF</color>
+    <color name="gifty_primary_container">#A7DF9F</color>
+    <color name="gifty_on_primary_container">#00210F</color>
+    <color name="gifty_secondary">#4CAF50</color>
+    <color name="gifty_on_secondary">#FFFFFFFF</color>
+    <color name="gifty_secondary_container">#D7F2D9</color>
+    <color name="gifty_on_secondary_container">#102116</color>
+    <color name="gifty_background">#FFFFFFFF</color>
+    <color name="gifty_on_background">#FF000000</color>
+    <color name="gifty_surface">#FFFFFFFF</color>
+    <color name="gifty_on_surface">#1B1B1B</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+</resources>
